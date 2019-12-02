@@ -58,7 +58,7 @@ public class BusinessCMD implements CommandExecutor {
 			}
 		}
 		if (size == 3) {
-			if (args[0].equalsIgnoreCase("setdisplayname")&& p.hasPermission("bs.admin"))
+			if (args[0].equalsIgnoreCase("setdisplayname") && p.hasPermission("bs.admin"))
 				return SetDisNameCmdHandler.args3(p, args[1], args[2]);
 			if (args[0].equalsIgnoreCase("setdoxod") && p.hasPermission("bs.admin"))
 				return SetDoxodCmdHandler.args3(p, args[1], Integer.parseInt(args[2]));

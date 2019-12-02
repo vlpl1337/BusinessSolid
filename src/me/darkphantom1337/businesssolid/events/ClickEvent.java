@@ -38,19 +38,30 @@ public class ClickEvent implements Listener {
 		Player p = (Player) e.getWhoClicked();
 		if (inv != null) {
 			String name = inv.getTitle();
-			if (name.equals(Sell_GUI.getTitle())) 
+			if (name.equals(Sell_GUI.getTitle())) {
 				SellGuiHandler.processAction(p, item);
-			if (name.equals(Buy_GUI.getTitle()))  
+				e.setCancelled(true);
+			}
+			if (name.equals(Buy_GUI.getTitle())) {
 				BuyGuiHandler.processAction(p, item);
-			if (name.equals(Info_GUI.getTitle()))
+				e.setCancelled(true);
+			}
+			if (name.equals(Info_GUI.getTitle())) {
 				InfoGuiHandler.processAction(p, item);
-			if (name.equals(Out_GUI.getTitle()))
+				e.setCancelled(true);
+			}
+			if (name.equals(Out_GUI.getTitle())) {
 				OutMoneyHandler.processAction(p, item);
-			if (name.equals(Upgrade_Sell_GUI.getTitle()))
+				e.setCancelled(true);
+			}
+			if (name.equals(Upgrade_Sell_GUI.getTitle())) {
 				UpgradeSellGuiHandler.processAction(p, item);
-			if (name.equals(Upgrade_GUI.getTitle())) 
-				UpgradeGuiHandler.processAction(p, item,e.getSlot());
-			e.setCancelled(true);
+				e.setCancelled(true);
+			}
+			if (name.equals(Upgrade_GUI.getTitle())) {
+				UpgradeGuiHandler.processAction(p, item, e.getSlot());
+				e.setCancelled(true);
+			}
 		}
 	}
 }
