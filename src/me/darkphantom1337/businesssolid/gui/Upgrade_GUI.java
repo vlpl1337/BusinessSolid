@@ -16,7 +16,6 @@ import me.darkphantom1337.businesssolid.files.UpgradeFile;
 
 public class Upgrade_GUI {
 
-	@SuppressWarnings("unused")
 	private static Main plugin;
 
 	@SuppressWarnings("static-access")
@@ -24,6 +23,7 @@ public class Upgrade_GUI {
 		this.plugin = plugin;
 	}
 
+	@SuppressWarnings("static-access")
 	public static Inventory bsdef = Bukkit.createInventory(null, 9, plugin.upg);
 
 	public static void openUpgr(Player p, String bsname) {

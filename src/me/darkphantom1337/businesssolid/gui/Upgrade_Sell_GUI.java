@@ -14,7 +14,6 @@ import me.darkphantom1337.businesssolid.files.BusinessDataFile;
 
 public class Upgrade_Sell_GUI {
 
-	@SuppressWarnings("unused")
 	private static Main plugin;
 
 	@SuppressWarnings("static-access")
@@ -22,6 +21,7 @@ public class Upgrade_Sell_GUI {
 		this.plugin = plugin;
 	}
 
+	@SuppressWarnings("static-access")
 	public static Inventory bsdef = Bukkit.createInventory(null, 9, plugin.upsell);
 
 	public static void open(Player p, String bsname) {

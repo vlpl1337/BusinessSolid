@@ -21,7 +21,6 @@ import me.darkphantom1337.businesssolid.files.UpgradeFile;
 
 public class BusinessCMD implements CommandExecutor {
 
-	@SuppressWarnings("unused")
 	private static Main plugin;
 
 	@SuppressWarnings("static-access")
@@ -29,6 +28,7 @@ public class BusinessCMD implements CommandExecutor {
 		this.plugin = plugin;
 	}
 
+	@SuppressWarnings("static-access")
 	@Override
 	public boolean onCommand(CommandSender sender, Command cmd, String label, String[] args) {
 		if (sender instanceof Player == false) {

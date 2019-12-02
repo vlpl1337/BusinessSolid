@@ -21,6 +21,7 @@ public class Buy_GUI {
 		this.plugin = plugin;
 	}
 
+	@SuppressWarnings("static-access")
 	public static Inventory buy_gui = Bukkit.createInventory(null, 9, plugin.buy);
 
 	@SuppressWarnings({ "static-access", "deprecation" })

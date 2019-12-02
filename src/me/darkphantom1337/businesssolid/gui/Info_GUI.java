@@ -15,7 +15,6 @@ import me.darkphantom1337.businesssolid.files.BusinessDataFile;
 
 public class Info_GUI {
 
-	@SuppressWarnings("unused")
 	private static Main plugin;
 
 	@SuppressWarnings("static-access")
@@ -23,6 +22,7 @@ public class Info_GUI {
 		this.plugin = plugin;
 	}
 
+	@SuppressWarnings("static-access")
 	public static Inventory info_gui = Bukkit.createInventory(null, 9, plugin.info);
 
 	public static void open(Player p, String bsname) {

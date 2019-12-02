@@ -17,7 +17,6 @@ import me.darkphantom1337.businesssolid.api.ItemAPI;
 
 public class Out_GUI {
 
-	@SuppressWarnings("unused")
 	private static Main plugin;
 
 	@SuppressWarnings("static-access")
@@ -30,6 +29,7 @@ public class Out_GUI {
 
 	public static List<String> summ = Arrays.asList(new String[] { "§a+50", "§a+100", "§a+300", "§a+500", "§a+1000",
 			"§a+3000", "§a+5000", "§a+10000", "§a+30000" });
+	@SuppressWarnings("static-access")
 	public static Inventory out_gui = Bukkit.createInventory(null, 54, plugin.out);
 
 	public static void open(Player p, String bsname) {

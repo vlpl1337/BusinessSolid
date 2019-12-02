@@ -16,7 +16,6 @@ import me.darkphantom1337.businesssolid.files.BusinessDataFile;
 
 public class Sell_GUI {
 
-	@SuppressWarnings("unused")
 	private static Main plugin;
 
 	@SuppressWarnings("static-access")
@@ -29,6 +28,7 @@ public class Sell_GUI {
 
 	public static List<String> summ = Arrays.asList(new String[] { "§a+50", "§a+100", "§a+300", "§a+500", "§a+1000",
 			"§a+3000", "§a+5000", "§a+10000", "§a+30000" });
+	@SuppressWarnings("static-access")
 	public static Inventory bsdef = Bukkit.createInventory(null, 54, plugin.sell);
 
 	public static void open(Player p, String bsname) {
@@ -56,8 +56,10 @@ public class Sell_GUI {
 		}
 		bometa.setDisplayName("§eИнформация о бизнесе");
 		bometa.setLore(Arrays.asList(new String[] { "", "§7Название: " + disname, "§7ID: §6" + bsname,
-				"§7Владелец: §6" + owner, "§7Макс.Банк: §6" + Hologram.getFixedPrice(maxbank) + " §a$", "§7Текущий банк: §e" + Hologram.getFixedPrice(curbank)+ " §a$",
-				"§7Доход в час: §6" + Hologram.getFixedPrice(profit) + " §a$", "§7Улучшения: " + (upgrade != null ? "§aДоступны" : "§cНе доступны") }));
+				"§7Владелец: §6" + owner, "§7Макс.Банк: §6" + Hologram.getFixedPrice(maxbank) + " §a$",
+				"§7Текущий банк: §e" + Hologram.getFixedPrice(curbank) + " §a$",
+				"§7Доход в час: §6" + Hologram.getFixedPrice(profit) + " §a$",
+				"§7Улучшения: " + (upgrade != null ? "§aДоступны" : "§cНе доступны") }));
 		book.setItemMeta(bometa);
 		upgrmeta.setDisplayName("§aПродать бизнес");
 		upgrmeta.setLore(Arrays
@@ -68,7 +70,7 @@ public class Sell_GUI {
 		sellmeta.setLore(Arrays.asList(new String[] { "§7Может это и к лучшему :-)" }));
 		sell.setDurability((short) 14);
 		book.setItemMeta(bometa);
-		summa_meta.setDisplayName("§eЦена продажи безнеса: §a" + 0 );
+		summa_meta.setDisplayName("§eЦена продажи безнеса: §a" + 0);
 		summa_meta.setLore(Arrays.asList(new String[] { "§7Бизнес будет выставен на продажу за §a" + 0 + " §a$",
 				"§7Нажмите §eЛКМ/ПКМ §7чтобы сбросить сумму к 0" }));
 		summa_stack.setItemMeta(summa_meta);

@@ -12,6 +12,7 @@ import me.darkphantom1337.businesssolid.files.PlayerDataFile;
 
 public class JoinEvent implements Listener {
 
+	@SuppressWarnings("unused")
 	private static Main plugin;
 
 	@SuppressWarnings("static-access")
