@@ -1,0 +1,11 @@
+name: BusinessSolid
+version: 1.0.0
+author: DarkPhantom1337
+description: Business in Minecraft!
+main: me.darkphantom1337.businesssolid.Main
+
+depend: [HolographicDisplays,TouchscreenHolograms,Vault]
+
+commands:
+  bs:
+  
